@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mehndi design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-pink-50">
+    <!-- ------------------------ Navbar ---------------------------- -->
+<nav class="bg-white/80 backdrop-blur-md shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-2">
+      <span class="text-3xl">🌿</span>
+      <h1 class="text-2xl font-bold text-pink-600">MehndiArt</h1>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex items-center gap-8 text-gray-700 font-medium">
+      <li  class="hover:text-pink-500 transition cursor-pointer"><a>Home</a></li>
+      <li class="hover:text-pink-500 transition cursor-pointer">Designs</li>
+      <li class="hover:text-pink-500 transition cursor-pointer">Gallery</li>
+      <li class="hover:text-pink-500 transition cursor-pointer"><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <!-- Button -->
+    <div class="hidden md:block">
+      <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-600 transition">
+        Book Now
+      </button>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button id="menuBtn" class="md:hidden text-gray-700 text-2xl">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white shadow-lg">
+    <ul class="flex flex-col items-center gap-4 py-6 text-gray-700 font-medium">
+      <li class="hover:text-pink-500">Home</li>
+      <li class="hover:text-pink-500">Designs</li>
+      <li class="hover:text-pink-500">Gallery</li>
+      <li class="hover:text-pink-500">Contact</li>
+      <button class="bg-pink-500 text-white px-6 py-2 rounded-full">
+        Book Now
+      </button>
+    </ul>
+  </div>
+</nav>
+
+<!-- ------------------------------- home section ------------------------------- -->
+<section class="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+  <!-- Left Content -->
+  <div>
+    <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+      <span class="text-pink-600 inline-block animate-pulse">
+        Welcome to
+      </span>
+      <br />
+      <span id="typingText" class="text-gray-900 border-r-4 border-pink-500 pr-2"></span>
+    </h1>
+
+    <p class="text-gray-600 mt-6 max-w-md">
+      Discover beautiful, modern and traditional mehndi designs
+      crafted for weddings, festivals and special moments.
+    </p>
+
+    <button class="mt-8 bg-pink-500 text-white px-8 py-3 rounded-full hover:bg-pink-600 transition">
+      Explore Designs
+    </button>
+  </div>
+
+  <!-- Right Images -->
+  <div class="relative flex justify-center items-center">
+
+    <img src="images/image01.webp"
+      class="w-48 h-64 object-cover rounded-2xl shadow-lg absolute -top-10 left-10 animate-float">
+
+    <img src="images/image02.jpg"
+      class="w-52 h-72 object-cover rounded-2xl shadow-xl z-10 animate-floatSlow">
+
+    <img src="images/image03.jpg"
+      class="w-44 h-60 object-cover rounded-2xl shadow-lg absolute bottom-0 right-10 animate-float">
+
+  </div>
+
+</section>
+
+<!------------- Mehndi Designs Section ------------------->
+<section class="max-w-7xl mx-auto px-6 py-16">
+
+  <!-- Section Title -->
+  <div class="text-center mb-12">
+    <h2 class="text-4xl font-bold text-gray-800">
+      Our <span class="text-pink-600">Mehndi Designs</span>
+    </h2>
+    <p class="text-gray-600 mt-3">
+      Explore our most popular mehndi design styles
+    </p>
+  </div>
+
+  <!-- Cards Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
+
+    <!-- Card 1 -->
+    <div class="group relative rounded-2xl overflow-hidden shadow-lg">
+      <img src="images/image01.webp"
+        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition"></div>
+
+      <div class="absolute bottom-6 left-6 text-white opacity-0 group-hover:opacity-100 transition">
+        <h3 class="text-2xl font-semibold">Bridal Mehndi</h3>
+        <p class="text-sm mt-1">Traditional & detailed designs</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="group relative rounded-2xl overflow-hidden shadow-lg">
+      <img src="images/image02.jpg"
+        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition"></div>
+
+      <div class="absolute bottom-6 left-6 text-white opacity-0 group-hover:opacity-100 transition">
+        <h3 class="text-2xl font-semibold">Arabic Mehndi</h3>
+        <p class="text-sm mt-1">Bold & modern patterns</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group relative rounded-2xl overflow-hidden shadow-lg">
+      <img src="images/image03.jpg"
+        class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition"></div>
+
+      <div class="absolute bottom-6 left-6 text-white opacity-0 group-hover:opacity-100 transition">
+        <h3 class="text-2xl font-semibold">Minimal Mehndi</h3>
+        <p class="text-sm mt-1">Simple & elegant look</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!--------------- Why Choose Us ------------------------->
+<section class="bg-pink-50 py-16">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Title -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-gray-800">
+        Why <span class="text-pink-600">Choose Us</span>
+      </h2>
+      <p class="text-gray-600 mt-3">
+        We provide the best mehndi experience
+      </p>
+    </div>
+
+    <!-- Features -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+
+      <div class="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition">
+        <div class="text-4xl mb-4">🌿</div>
+        <h3 class="font-semibold text-lg">Natural Mehndi</h3>
+        <p class="text-gray-600 text-sm mt-2">
+          100% natural & skin-friendly mehndi.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition">
+        <div class="text-4xl mb-4">🎨</div>
+        <h3 class="font-semibold text-lg">Creative Designs</h3>
+        <p class="text-gray-600 text-sm mt-2">
+          Modern & traditional mehndi patterns.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition">
+        <div class="text-4xl mb-4">⏰</div>
+        <h3 class="font-semibold text-lg">On-Time Service</h3>
+        <p class="text-gray-600 text-sm mt-2">
+          We value your time & commitment.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition">
+        <div class="text-4xl mb-4">💍</div>
+        <h3 class="font-semibold text-lg">Wedding Experts</h3>
+        <p class="text-gray-600 text-sm mt-2">
+          Specialized in bridal mehndi services.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!--------------- Gallery Section --------------------->
+<section class="bg-pink-50 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-14">
+      <h2 class="text-4xl font-bold text-gray-800">
+        Our <span class="text-pink-600">Mehndi Gallery</span>
+      </h2>
+      <p class="text-gray-600 mt-3">
+        A collection of our most loved mehndi designs
+      </p>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
+
+      <!-- Card 1 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-xl">
+        <img src="images/image01.webp"
+          class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+
+        <div class="absolute bottom-6 left-6 text-white">
+          <h3 class="text-2xl font-semibold">Bridal Mehndi</h3>
+          <p class="text-sm opacity-80">Wedding Special Design</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-xl">
+        <img src="images/image02.jpg"
+          class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+
+        <div class="absolute bottom-6 left-6 text-white">
+          <h3 class="text-2xl font-semibold">Arabic Mehndi</h3>
+          <p class="text-sm opacity-80">Bold & Stylish Patterns</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-xl">
+        <img src="images/image03.jpg"
+          class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+
+        <div class="absolute bottom-6 left-6 text-white">
+          <h3 class="text-2xl font-semibold">Minimal Mehndi</h3>
+          <p class="text-sm opacity-80">Simple & Elegant Look</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-xl">
+        <img src="images/image02.jpg"
+          class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+
+        <div class="absolute bottom-6 left-6 text-white">
+          <h3 class="text-2xl font-semibold">Festival Mehndi</h3>
+          <p class="text-sm opacity-80">Perfect for Celebrations</p>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-xl">
+        <img src="images/image03.jpg"
+          class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+
+        <div class="absolute bottom-6 left-6 text-white">
+          <h3 class="text-2xl font-semibold">Traditional Mehndi</h3>
+          <p class="text-sm opacity-80">Classic Indian Designs</p>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-xl">
+        <img src="images/image01.webp"
+          class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+
+        <div class="absolute bottom-6 left-6 text-white">
+          <h3 class="text-2xl font-semibold">Modern Mehndi</h3>
+          <p class="text-sm opacity-80">Trendy & Unique Style</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="bg-pink-600 py-20">
+  <div class="max-w-7xl mx-auto px-6 text-center text-white">
+
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">
+      Ready for Your Perfect Mehndi?
+    </h2>
+
+    <p class="text-lg md:text-xl mb-8 opacity-90">
+      Book our expert mehndi artist for weddings, festivals, and special occasions.
+    </p>
+
+    <button class="bg-white text-pink-600 font-semibold px-8 py-4 rounded-full text-lg hover:bg-pink-50 transition">
+      Book Now
+    </button>
+
+  </div>
+</section>
+
+<!-- ------------------------------- footer section ------------------------------- -->
+ <!-- Footer -->
+<footer class="bg-white py-12 shadow-inner mt-16">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+    <!-- Logo & About -->
+    <div>
+      <h1 class="text-2xl font-bold text-pink-600 mb-3">MehndiArt</h1>
+      <p class="text-gray-600 text-sm">
+        Your one-stop destination for beautiful mehndi designs.  
+        Perfect for weddings, festivals, and special occasions.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-gray-800 font-semibold mb-3">Quick Links</h3>
+      <ul class="text-gray-600 space-y-2">
+        <li class="hover:text-pink-500 cursor-pointer transition">Home</li>
+        <li class="hover:text-pink-500 cursor-pointer transition">Designs</li>
+        <li class="hover:text-pink-500 cursor-pointer transition">Gallery</li>
+        <li class="hover:text-pink-500 cursor-pointer transition">Contact</li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div>
+      <h3 class="text-gray-800 font-semibold mb-3">Follow Us</h3>
+      <div class="flex gap-4 text-gray-600 text-2xl">
+        <a href="#" class="hover:text-pink-500 transition">🌐</a>
+        <a href="#" class="hover:text-pink-500 transition">📸</a>
+        <a href="#" class="hover:text-pink-500 transition">👍</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Text -->
+  <div class="text-center text-gray-500 text-sm mt-10">
+    © 2026 MehndiArt | UI Demo for Interview
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+    <script src="js/main.js"></script>    
+</body>
+</html>
